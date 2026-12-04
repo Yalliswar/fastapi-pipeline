@@ -128,3 +128,7 @@ curl -i http://127.0.0.1:8000/ready
 ## Production hardening
 
 Use HTTPS with a domain and reverse proxy/load balancer; keep Jenkins private behind VPN or restricted admin access; prefer AWS Secrets Manager with an EC2 IAM role; isolate Jenkins from the application host; add automated tests, image scanning, backups and monitoring; use a least-privilege MongoDB user and restrict Atlas network access to the EC2 egress IP. This single-EC2 setup is a learning environment, not a high-availability production architecture.
+
+
+
+

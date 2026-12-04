@@ -4,3 +4,4 @@ pymongo[srv]==4.13.0
 pwdlib[argon2]==0.2.1
 PyJWT==2.10.1
 python-dotenv==1.1.0
+# 6b0f8fd421654fb8bafd3ef7a688e214
